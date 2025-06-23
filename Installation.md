@@ -14,3 +14,4 @@ When you start the app for the first time, a setup screen is presented:
 
 The app will try to locate where Simulator Controller is installed. If it cannot find it, please provide the correct location for Simulator Controller.
 It will also try to locate where Assetto Corsa is installed. If it cannot find it, please provide the correct location for Assetto Corsa.
+Press Save to continue in the app.
