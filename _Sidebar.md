@@ -3,7 +3,7 @@
 * [Main Screen](https://github.com/mauricebish/SimControllerCreator/wiki/Main-Screen)
   * [Creating Car Definitions](https://github.com/mauricebish/SimControllerCreator/wiki/Creating-Car-definitions)
   * [Editing Car Definitions](https://github.com/mauricebish/SimControllerCreator/wiki/Editing-Car-Definitions)
-    * Editing Screen - Clicks Handler
+    * [Editing Screen - Clicks Handler](https://github.com/mauricebish/SimControllerCreator/wiki/Editing-Screen-%E2%80%90-Click-Handler)
 
 
 
