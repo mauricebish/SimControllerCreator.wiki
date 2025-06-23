@@ -20,3 +20,5 @@ You can edit an item in the list by clicking in a cell in the list.
 Editing in the list is only posible for the cells Sim. Control Property and Handler.
 More detailed editing is posible by double clicking the row.
 
+You can find more info on this matter in the Wiki of Simulator Controller at:
+https://github.com/SeriousOldMan/Simulator-Controller/wiki/Setup-Workbench#extending-and-cutomizing-setup-workbench
