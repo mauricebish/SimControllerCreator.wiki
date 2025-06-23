@@ -1,4 +1,7 @@
-Overview
-Installation
-Main Screen
+* Overview
+* Installation
+* Main Screen
+* Creating Car Definitions
+* Editing Car Definitions
+
 
