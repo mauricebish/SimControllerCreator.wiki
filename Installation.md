@@ -1,0 +1,1 @@
+Download the latest version from the releases page
