@@ -10,3 +10,4 @@ Feel free to explore it.
 
 When you start the app for the first time, a setup screen is presented:
 
+![Setup Screen](https://github.com/mauricebish/SimControllerCreator/blob/main/screenshots/setup_screen.png)
