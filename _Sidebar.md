@@ -1,7 +1,7 @@
 * [Overview](https://github.com/mauricebish/SimControllerCreator/wiki)
 * [Installation](https://github.com/mauricebish/SimControllerCreator/wiki/Installation)
 * [Main Screen](https://github.com/mauricebish/SimControllerCreator/wiki/Main-Screen)
-  * Creating Car Definitions
+  * [Creating Car Definitions](https://github.com/mauricebish/SimControllerCreator/wiki/Creating-Car-definitions)
   * Editing Car Definitions
 
 
