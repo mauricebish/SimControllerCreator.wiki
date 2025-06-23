@@ -1,1 +1,9 @@
-Download the latest version from the releases page
+Download the latest version from the releases page at
+https://github.com/mauricebish/SimControllerCreator/releases
+
+After you've downloaded the setup file, you can install it by running the executable.
+Install the app to the folder of your choice.
+
+The app will create a folder in your Documents folder, called SimDefCreator.
+There it will store settings and data needed for the app.
+Feel free to explore it.
