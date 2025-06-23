@@ -13,4 +13,7 @@ The app will process the definition as follows:
 The green coloured items have been matched with the Assetto Corsa definition file from the Simulator Controller.
 The light blue items are custom items in the Simulator Controller definition file
 
- 
+You can filter out the non-mapped items by clicking the button in the left corner of the list.
+You can filter out the mapped items by clicking the button in the right corner of the list.
+
+You can edit an item in the list by clicking in a cell in the list, or by double-clicking the row.
