@@ -16,4 +16,7 @@ The light blue items are custom items in the Simulator Controller definition fil
 You can filter out the non-mapped items by clicking the button in the left corner of the list.
 You can filter out the mapped items by clicking the button in the right corner of the list.
 
-You can edit an item in the list by clicking in a cell in the list, or by double-clicking the row.
+You can edit an item in the list by clicking in a cell in the list.
+Editing in the list is only posible for the cells Sim. Control Property and Handler.
+More detailed editing is posible by double clicking the row.
+
