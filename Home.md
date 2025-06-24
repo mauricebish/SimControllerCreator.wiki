@@ -4,3 +4,4 @@ You can find more information about Simulator Controller at:
 
 https://github.com/SeriousOldMan/Simulator-Controller/wiki
 
+![Main Screen](https://github.com/mauricebish/SimControllerCreator/blob/main/screenshots/main_screen.png)
