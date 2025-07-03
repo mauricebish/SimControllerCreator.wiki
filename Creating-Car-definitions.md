@@ -6,7 +6,7 @@ This will present the following screen:
 By pressing next, the app will load the Car Information from Assetto Corsa, and will place the files in the 'Documents\SimDefCreator\Cars' folder.
 The files that are placed are called: 
 
-ai_tyres.ini
+ai_tyres.ini<br>
 car.ini
 setup.ini
 
