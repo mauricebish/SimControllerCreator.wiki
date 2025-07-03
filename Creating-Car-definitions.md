@@ -5,11 +5,11 @@ This will present the following screen:
 
 By pressing next, the app will load the Car Information from Assetto Corsa, and will place the files in the 'Documents\SimDefCreator\Cars' folder.
 The files that are placed are called: 
-
+<br/>
 ai_tyres.ini<br>
-car.ini
-setup.ini
-
+car.ini<br>
+setup.ini<br>
+<br>
 Simulator Controller files are also generated/changed in 'Documents\Simulator Controller\Garage' and 'Documents\Simulator Controller\Simulator Data\AC'
 
 After pressing next, the App will check if there is any tyre data available. And will present you with a screen to map the tyres to Simulator Controller tyres:
