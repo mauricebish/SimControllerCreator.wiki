@@ -1,4 +1,4 @@
-You can create a new car definition by selecting one or more cars from the main screen and either click the New Definition button in the main menu, of by right clicking the car, and select New from the popup menu. 
+You can create a new car definition by selecting one or more cars (CTRL+Click cars) from the main screen and either click the New Definition button in the main menu, of by right clicking the car, and select New from the popup menu. 
 This will present the following screen:
 
 ![New Car Start](https://github.com/mauricebish/SimControllerCreator/blob/main/screenshots/new_car_start.png)
